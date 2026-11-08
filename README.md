@@ -167,7 +167,6 @@ MindZero_CN/
 ├── patch/manifest.json    补丁清单（385 个补丁二进制不入库，本地 build 生成）
 ├── backup/                原版备份（install 时自动生成，不入库）
 ├── ref/README.md          参考项目来源说明（第三方源码不随仓库分发）
-├── DLSS5_可行性评估.md    DLSS 5 / dlss5-anywhere 可行性评估
 └── mzscale.log            缩放器运行日志（不入库）
 ```
 
@@ -304,14 +303,4 @@ Alt+Tab 切出去不会挡住桌面；重新聚焦自动恢复。
   失焦时自动隐藏可缓解。
 - 多显示器：`monitor` 非 0 时目前用虚拟桌面偏移估算位置，若要精确定位可在
   `display_size()` 中改用 `EnumDisplayMonitors`。
-
-### 关于 DLSS 5 / dlss5-anywhere
-
-已就 [Won-Cafe/dlss5-anywhere](https://github.com/Won-Cafe/dlss5-anywhere) 做过可行性
-评估，结论是**不建议接入**：其神经渲染必须挂在 Lossless Scaling 的 D3D `Present` 上，
-而本缩放器是 GDI 呈现；本机 RTX 4060 Ti 不在 NVIDIA 官方 RTX 50 支持范围内，只能依赖
-社区补丁运行时；`MIND.exe` 为 32 位 OpenGL，也无法作为 64 位 ReShade add-on 的宿主；
-且 DLSS 5 NR 不是超分辨率，还会重绘 HUD 与字幕，威胁汉化字形的可读性。完整论证、
-三条路径评级与最小试验清单见 `DLSS5_可行性评估.md`，参考源码在
-`ref/dlss5-anywhere/`。
 
