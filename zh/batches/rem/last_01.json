@@ -1,0 +1,702 @@
+[
+ {
+  "id": "ui/GameTextEvent.l#55",
+  "jp": "ええ、先へ進みましょう\n距離的にはもう少しよ",
+  "ref": "",
+  "cap": 22,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextEvent.l#120",
+  "jp": "ようやく辿り着けた\nふたり、目指していた場所に",
+  "ref": "",
+  "cap": 23,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextEvent.l#355",
+  "jp": "ええ、先へ進みましょう\n距離的にはもう少しよ",
+  "ref": "",
+  "cap": 22,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextEvent.l#420",
+  "jp": "ようやく辿り着けた\nふたり、目指していた場所に",
+  "ref": "",
+  "cap": 23,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextItem.l#336",
+  "jp": "ＨＰを全回復し\n全ての状態異常を直すことが出来る",
+  "ref": "",
+  "cap": 24,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextItem.l#339",
+  "jp": "一時的にＡＴＫを上昇させることが出来る",
+  "ref": "",
+  "cap": 19,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextItem.l#340",
+  "jp": "一時的にＤＥＦを上昇させることが出来る",
+  "ref": "",
+  "cap": 19,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextNetwork.l#12",
+  "jp": "不明なエラーが発生しました。",
+  "ref": "",
+  "cap": 14,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextNetwork.l#14",
+  "jp": "エラーが発生しました。",
+  "ref": "",
+  "cap": 11,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#180",
+  "jp": "そして出会う白き夢",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#181",
+  "jp": "白い兎に誘われて",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#182",
+  "jp": "百獣の王の威厳",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#196",
+  "jp": "爆発物にご用心",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#200",
+  "jp": "黒の樹を目指して",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#210",
+  "jp": "白い兎を追いかけて",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#211",
+  "jp": "進み始めた白き道",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#212",
+  "jp": "世界は白く輝いて",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#214",
+  "jp": "白き夢を",
+  "ref": "",
+  "cap": 4,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#225",
+  "jp": "工場にほにゃらら",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#234",
+  "jp": "羊皮かぶりのフェンリル",
+  "ref": "",
+  "cap": 11,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#380",
+  "jp": "　そして出会う白き夢 ： 深く包まれた緑の森 そして出会うのは……",
+  "ref": "",
+  "cap": 33,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#381",
+  "jp": "　白い兎に誘われて ： ひとりの少女を追いかけた先に待っているのは……",
+  "ref": "",
+  "cap": 35,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#382",
+  "jp": "　百獣の王の威厳 ： 百獣の王がふたりの少女へ牙を向いた時……",
+  "ref": "",
+  "cap": 31,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#396",
+  "jp": "　爆発物にご用心 ： 触れると爆発 危険地帯を抜けた先へ……",
+  "ref": "",
+  "cap": 30,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#400",
+  "jp": "　黒の樹を目指して ： ひとり先へ進んだメイを追いかけた先には……",
+  "ref": "",
+  "cap": 33,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#408",
+  "jp": "　白い兎を追いかけて ： メイと共に生きる そう決めて進む道……",
+  "ref": "",
+  "cap": 32,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#409",
+  "jp": "　進み始めた白き道 ： それは人間として もう一度生きるために……",
+  "ref": "",
+  "cap": 33,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#410",
+  "jp": "　世界は白く輝いて ： 思い描く白い世界 隣にいるのは……",
+  "ref": "",
+  "cap": 29,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#412",
+  "jp": "　白き夢を ： 終わらない世界の先へ……",
+  "ref": "",
+  "cap": 20,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#423",
+  "jp": "工場にほにゃらら",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#432",
+  "jp": "　羊皮かぶりのフェンリル ： かぶることに 何の意味があるのだろうか……",
+  "ref": "",
+  "cap": 36,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#480",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#481",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#482",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： ライオ・ライオ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#483",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#484",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 47,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#488",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： レディ・ハニー　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#489",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： レディ・ハニー　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#490",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： レディ・ハニー　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#491",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： レディ・ハニー　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#492",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： レディ・ハニー　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 47,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#496",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#497",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#498",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#499",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#500",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 47,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#504",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： バード・ヘッド　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#505",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： バード・ヘッド　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#506",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： バード・ヘッド　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#507",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： バード・ヘッド　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#508",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： バード・ヘッド　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 47,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#512",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 46,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#513",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 46,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#514",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： ダイル・バイソン　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 46,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#515",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 46,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#516",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 48,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#520",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： ポセイドドン　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 44,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#521",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： ポセイドドン　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 44,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#522",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： ポセイドドン　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 44,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#523",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： ポセイドドン　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 44,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#524",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： ポセイドドン　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 46,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#528",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： アメリ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 41,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#529",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： アメリ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 41,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#530",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： アメリ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 41,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#531",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： アメリ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 41,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#532",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： アメリ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 43,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#536",
+  "jp": "　フリーステージ ； ミニマム　　　討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#537",
+  "jp": "　フリーステージ ； ショート　　　討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#538",
+  "jp": "　フリーステージ ； ミドル　　　討伐目標 ： ドラガネーシャ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#539",
+  "jp": "　フリーステージ ； ロング　　　討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 45,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#540",
+  "jp": "　フリーステージ ； エクストラ　　　討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 47,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#582",
+  "jp": "百獣の王がふたりの少女へ牙を向いた時……",
+  "ref": "",
+  "cap": 20,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#596",
+  "jp": "触れると爆発 危険地帯を抜けた先へ……",
+  "ref": "",
+  "cap": 19,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#610",
+  "jp": "思い描く白い世界 隣にいるのは……",
+  "ref": "",
+  "cap": 17,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#680",
+  "jp": "討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#681",
+  "jp": "討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#682",
+  "jp": "討伐目標 ： ライオ・ライオ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#683",
+  "jp": "討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#684",
+  "jp": "討伐目標 ： ライオ・ライオ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#688",
+  "jp": "討伐目標 ： レディ・ハニー　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#689",
+  "jp": "討伐目標 ： レディ・ハニー　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#690",
+  "jp": "討伐目標 ： レディ・ハニー　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#691",
+  "jp": "討伐目標 ： レディ・ハニー　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#692",
+  "jp": "討伐目標 ： レディ・ハニー　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#696",
+  "jp": "討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#697",
+  "jp": "討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#698",
+  "jp": "討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#699",
+  "jp": "討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#700",
+  "jp": "討伐目標 ： ドクター・ゲコ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#704",
+  "jp": "討伐目標 ： バード・ヘッド　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#705",
+  "jp": "討伐目標 ： バード・ヘッド　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#706",
+  "jp": "討伐目標 ： バード・ヘッド　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#707",
+  "jp": "討伐目標 ： バード・ヘッド　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#708",
+  "jp": "討伐目標 ： バード・ヘッド　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#712",
+  "jp": "討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#713",
+  "jp": "討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#714",
+  "jp": "討伐目標 ： ダイル・バイソン　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 29,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#715",
+  "jp": "討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 29,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#716",
+  "jp": "討伐目標 ： ダイル・バイソン　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 29,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#720",
+  "jp": "討伐目標 ： ポセイドドン　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 26,
+  "group": "ui"
+ }
+]

@@ -1,0 +1,702 @@
+[
+ {
+  "id": "ui/GameTextUI.l#123",
+  "jp": "ヘルプテキスト２２",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#124",
+  "jp": "ヘルプテキスト２３",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#125",
+  "jp": "ヘルプテキスト２４",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#126",
+  "jp": "ヘルプテキスト２５",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#127",
+  "jp": "ヘルプテキスト２６",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#128",
+  "jp": "ヘルプテキスト２７",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#129",
+  "jp": "ヘルプテキスト２８",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#130",
+  "jp": "ヘルプテキスト２９",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#131",
+  "jp": "ヘルプテキスト３０",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#132",
+  "jp": "ヘルプテキスト３１",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#133",
+  "jp": "ヘルプテキスト３２",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#134",
+  "jp": "ヘルプテキスト３３",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#135",
+  "jp": "ヘルプテキスト３４",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#136",
+  "jp": "ヘルプテキスト３５",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#137",
+  "jp": "ヘルプテキスト３６",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#138",
+  "jp": "ヘルプテキスト３７",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#139",
+  "jp": "ヘルプテキスト３８",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#140",
+  "jp": "ヘルプテキスト３９",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#141",
+  "jp": "ヘルプテキスト４０",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#188",
+  "jp": "出発しますか？",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUIEditor.l#178",
+  "jp": "春はあけぼの 春はあけぼの。やうやう白くなりゆく山際、",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "system/TextDataJP.bin#245",
+  "jp": "目的に合った生徒を選出して\nパーティを作成や編集をします",
+  "ref": "",
+  "cap": 55,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#249",
+  "jp": "別設備に移動して、\n治療や解呪、\n倉庫での道具整理を行います",
+  "ref": "",
+  "cap": 58,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#256",
+  "jp": "戦闘不能になった生徒を選択し、\n治療します",
+  "ref": "",
+  "cap": 41,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#258",
+  "jp": "目安箱やアルバムなど、\n冒険に必要な情報を\n確認できる施設です",
+  "ref": "",
+  "cap": 60,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#260",
+  "jp": "探検への出発や\n世界地図を確認する場所です",
+  "ref": "",
+  "cap": 41,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#288",
+  "jp": "%s にマインドガードが発動！",
+  "ref": "%s now has Mind Guard!",
+  "cap": 27,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#289",
+  "jp": "%s にマインドブレイクが発生！",
+  "ref": "%s now has Mind Break!",
+  "cap": 29,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#306",
+  "jp": "演奏や発声練習を聴きます",
+  "ref": "",
+  "cap": 24,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#318",
+  "jp": "%s を使う相手を\n選択して下さい",
+  "ref": "Select target for %s.",
+  "cap": 30,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#353",
+  "jp": "MIND発動演出を表示するか\nどうかを設定します",
+  "ref": "Choose whether or not to display MIND summoning animation.",
+  "cap": 43,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#354",
+  "jp": "戦闘時にMINDを自動で発動\nさせるかどうかを設定します",
+  "ref": "Choose whether or not to have your MINDs summoned automatically during battle.",
+  "cap": 51,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#431",
+  "jp": "目的地を選択して下さい",
+  "ref": "",
+  "cap": 22,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#562",
+  "jp": "ＭＩＮＤ発動不可能エリア",
+  "ref": "MIND Suppression Zone",
+  "cap": 24,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#565",
+  "jp": "%sに撃破ボーナス、ダメージブーストが発生する。",
+  "ref": "%s earned a victory boost to damage.",
+  "cap": 46,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#566",
+  "jp": "%sに撃破ボーナス、リカバリーが発生する。",
+  "ref": "%s earned a victory boost to recovery.",
+  "cap": 40,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#567",
+  "jp": "%sに撃破ボーナス、K.O.チャンスが発生する。",
+  "ref": "%s earned a victory boost to K.O. chance.",
+  "cap": 42,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#613",
+  "jp": "大技発動ってか！？",
+  "ref": "You going for it?!",
+  "cap": 18,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#636",
+  "jp": "『彼女』を発動させて！",
+  "ref": "Summon her!",
+  "cap": 22,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#637",
+  "jp": "ＬボタンでＭＩＮＤを発動できます",
+  "ref": "Summon your MIND with the L button.",
+  "cap": 32,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataJP.bin#641",
+  "jp": "あたしも発動させる！",
+  "ref": "I'm summoning mine too!",
+  "cap": 20,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#179",
+  "jp": "死亡SE：%3d  登場タイプ：%d",
+  "ref": "",
+  "cap": 27,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#180",
+  "jp": "盗み抵抗：%d",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#277",
+  "jp": "イベント発生無効",
+  "ref": "",
+  "cap": 16,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#308",
+  "jp": "%r書きくけ個",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#678",
+  "jp": "革の盾",
+  "ref": "",
+  "cap": 6,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#687",
+  "jp": "丸い盾",
+  "ref": "",
+  "cap": 6,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#690",
+  "jp": "塔の盾",
+  "ref": "",
+  "cap": 6,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#693",
+  "jp": "鱗の盾",
+  "ref": "",
+  "cap": 6,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#696",
+  "jp": "魔封じの盾",
+  "ref": "",
+  "cap": 10,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#699",
+  "jp": "刃の盾",
+  "ref": "",
+  "cap": 6,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1116",
+  "jp": "パーティスキル発動音",
+  "ref": "",
+  "cap": 20,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1182",
+  "jp": "トラップ発動",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1194",
+  "jp": "ＰＴスキル：%16s  発動者：%d",
+  "ref": "",
+  "cap": 28,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1408",
+  "jp": "癒し",
+  "ref": "",
+  "cap": 4,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1453",
+  "jp": "お茶目なヒットエフェクト",
+  "ref": "",
+  "cap": 24,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1494",
+  "jp": "ドラゴンatc2",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1495",
+  "jp": "ドラゴンatc2",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1496",
+  "jp": "ドラゴンatc2",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1503",
+  "jp": "ドラゴン紫atc1",
+  "ref": "",
+  "cap": 14,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1504",
+  "jp": "ドラゴン紫atc1_2",
+  "ref": "",
+  "cap": 16,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1505",
+  "jp": "ゴースト黒atc１",
+  "ref": "",
+  "cap": 15,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1506",
+  "jp": "ゴースト黒atc１_2",
+  "ref": "",
+  "cap": 17,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1507",
+  "jp": "ゴースト黒atc2",
+  "ref": "",
+  "cap": 14,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1508",
+  "jp": "ゴースト黒atc2_α",
+  "ref": "",
+  "cap": 17,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1509",
+  "jp": "ゴースト黒atc2_２",
+  "ref": "",
+  "cap": 17,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1514",
+  "jp": "ペンギンarc2",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1515",
+  "jp": "ペンギンarc2",
+  "ref": "",
+  "cap": 12,
+  "group": "system"
+ },
+ {
+  "id": "system/TextDataEx.bin#1920",
+  "jp": "ダンジョン目的",
+  "ref": "",
+  "cap": 14,
+  "group": "system"
+ },
+ {
+  "id": "misc/board.dat#1",
+  "jp": "相談完了\n千景紗菜の相談にのり、\nトレーニング好きな事が分かった。",
+  "ref": "",
+  "cap": 64,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#3",
+  "jp": "相談完了\n千景紗菜の相談にのり、\nＭＩＮＤとの出会いを知る事ができた。",
+  "ref": "",
+  "cap": 68,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#5",
+  "jp": "相談完了\n千景紗菜の戦う理由を\n知る事ができた。",
+  "ref": "",
+  "cap": 46,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#7",
+  "jp": "相談完了\n千景紗菜の意外なクセを\n知る事ができた。",
+  "ref": "",
+  "cap": 48,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#9",
+  "jp": "相談完了\n朝比奈獅子が\nヒーローに憧れる理由を\n知る事ができた。",
+  "ref": "",
+  "cap": 61,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#11",
+  "jp": "相談完了\n朝比奈獅子が\n通販好きになった理由を\n知る事ができた。",
+  "ref": "",
+  "cap": 61,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#20",
+  "jp": "天宮の\n虚無の監獄 -純白-３階層へ向かい、\n通販商品の効果を確かめよう。",
+  "ref": "",
+  "cap": 69,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#35",
+  "jp": "相談完了\n緒方洋一の事を少し知る事ができた。",
+  "ref": "",
+  "cap": 43,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#38",
+  "jp": "依頼完了\n白菊琴音が一歩成長した。",
+  "ref": "",
+  "cap": 33,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#41",
+  "jp": "依頼完了\n白菊琴音が一歩成長した。",
+  "ref": "",
+  "cap": 33,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#44",
+  "jp": "依頼完了\n白菊琴音が本当の自分と向き合えた。",
+  "ref": "",
+  "cap": 43,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#45",
+  "jp": "琴音の告白",
+  "ref": "",
+  "cap": 10,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#46",
+  "jp": "相談完了\n白菊琴音の事を少し知る事ができた。",
+  "ref": "",
+  "cap": 43,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#57",
+  "jp": "相談完了\nリィナの事を少し知る事ができた。",
+  "ref": "",
+  "cap": 41,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#59",
+  "jp": "相談完了\nリィナと店主の意外な繋がりを\n知る事ができた。",
+  "ref": "",
+  "cap": 54,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#61",
+  "jp": "相談完了\n神名雫と仲良くなれた。",
+  "ref": "",
+  "cap": 31,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#88",
+  "jp": "天宮の\n虚無の監獄 -純白-へ向かい、\n狂獣の胃石を探そう。",
+  "ref": "",
+  "cap": 55,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#118",
+  "jp": "虚無の監獄 -純白-２階層へ向かい、\n猫を探そう。",
+  "ref": "",
+  "cap": 46,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#122",
+  "jp": "相談完了\n不思議な話を聞く事ができた。",
+  "ref": "",
+  "cap": 37,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#136",
+  "jp": "相談完了\n合成について知る事ができた。",
+  "ref": "",
+  "cap": 37,
+  "group": "misc"
+ },
+ {
+  "id": "misc/board.dat#150",
+  "jp": "天宮の\n虚無の監獄 -純白-へ向かい、\n櫃を探そう。",
+  "ref": "",
+  "cap": 47,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#1",
+  "jp": "【人物】\nＣＶ：杉田 智和\nクールな性格で斜に構えているぶん誤解を受けやすいが、トラブルを見過ごせないお人好しな一面も持っている。家庭的なところもあり、料理の腕はそれなりのもの。",
+  "ref": "",
+  "cap": 175,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#3",
+  "jp": "【人物】\nＣＶ：佐藤 利奈\n慧のクラスメイト。\nスポーツなどで体を動かすことが好き。\n素直な性格で、思ったことがすぐに顔や行動に出るタイプ。責任感があり飾らない性格のためか、教師やクラスメイトから頼りにされている。",
+  "ref": "",
+  "cap": 209,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#5",
+  "jp": "【人物】\nＣＶ：中村 悠一\n慧のクラスメイト。\n明朗快活。底抜けに明るいお馬鹿さん。\n通信販売の商品に目がなく、自分の身長が伸びたのはセガノビールという謎の錠剤のおかげだと思っている。意外と勘は鋭くヤマカンは当たる方。慧とは中学校時代からの付き合い。",
+  "ref": "",
+  "cap": 245,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#11",
+  "jp": "【人物】\nＣＶ：野水 伊織\nアルベルティーネ家の現当主。\n年齢の割に落ち着いている、どこか古風なお嬢様。\n人ごみを好まず、町外れの洋館に住んでいる。\nお嬢様育ちの為か、やや価値観がずれており、庶民的なモノに興味を抱いている。",
+  "ref": "",
+  "cap": 218,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#13",
+  "jp": "【人物】\nＣＶ：津田 健次郎\n慧達の前に現れた謎の人物。\n冷静で非常に頭が切れる。長い銀の髪が特徴。狂精神界への出入りが可能なことから、MIND使いと推測されるが、その目的、真意は定かではない。",
+  "ref": "",
+  "cap": 186,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#17",
+  "jp": "【人物】\nＣＶ：浅川 悠\n慧たちの前に現れた、色香を漂わせる美しい女性。\n共に行動するリーダー格の男を盲目的に慕っており、\nその忠誠心は本物。\n常に気高く、楽し気に振る舞っていながらも、\nその言動に時折憂いが見え隠れする。",
+  "ref": "",
+  "cap": 215,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#19",
+  "jp": "【人物】\nＣＶ：下田 麻美\n慧たちの前に現れた、謎の人物。\nあどけなさの残る子供で、手にはいつもスマホを持っている。幼い故に、現実と架空の境目が危うい節がある。",
+  "ref": "",
+  "cap": 156,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#28",
+  "jp": "【固有名詞】\n警察が未発表の最危険ドラッグとして指定している悪魔のクスリ。\n使用者に幻覚・幻聴・攻撃的思考を同時に発症させると言われている。",
+  "ref": "",
+  "cap": 138,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#29",
+  "jp": "【組織】\nＭＩＮＤ対策課の略称。\n正式名称は「ＭＩＮＤ Ｔｅｒｍｉｎａｔｅ」\n「ＭＩＮＤ」絡みの凶悪事件を専門としており、世界から「ＭＩＮＤ」を根絶させることを目的としている。",
+  "ref": "",
+  "cap": 172,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#36",
+  "jp": "【固有名詞】\nＭｅｎｔａｌ　\nＩｎｓｉｄｅ　\nＮｏｂｏｄｙ　\nＤｏｌｌ\n狂精神界の住人。基本的な性格は、獰猛にして攻撃的。\n物質界においては説明のつかないような、不可思議な力を有している。",
+  "ref": "",
+  "cap": 182,
+  "group": "misc"
+ }
+]

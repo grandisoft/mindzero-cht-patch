@@ -1,0 +1,310 @@
+[
+ {
+  "id": "misc/termItem.dat#40",
+  "jp": "【施設】\n日穂里にある緒方の探偵事務所。\n一般的な探偵事務所と違い、ＭＩＮＤ関連の調査依頼が多く集まる。",
+  "ref": "",
+  "cap": 102,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#46",
+  "jp": "謎の発光現象",
+  "ref": "",
+  "cap": 12,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#47",
+  "jp": "【ニュース】\n連結特異点が発見された場所で確認されていた現象。\n魚の大量死や行方不明者の報告がある。",
+  "ref": "",
+  "cap": 98,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#55",
+  "jp": "【商品】\n鎌田警部補がよく噛んでいる飴。\n消費量を考えると煙草を吸ったほうが経済的である。",
+  "ref": "",
+  "cap": 88,
+  "group": "misc"
+ },
+ {
+  "id": "misc/termItem.dat#65",
+  "jp": "【チュートリアル】\n戦闘の応用的な説明が確認できます。",
+  "ref": "",
+  "cap": 53,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#77",
+  "jp": "順番や相性、性格に注意しましょう。",
+  "ref": "",
+  "cap": 34,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#78",
+  "jp": "最初のうちは、@3r前衛@0r（@3r前３人@0r）には@3r戦士@0rや@3r盗賊@0r、@3r僧侶@0r",
+  "ref": "",
+  "cap": 78,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#83",
+  "jp": "また、学徒同士は、種族による@3r相性@0rや@3r性格@0rによって",
+  "ref": "",
+  "cap": 58,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#85",
+  "jp": "学徒の@3r相性@0rは、@3r相性を補正する個人の成長値@0rにより",
+  "ref": "",
+  "cap": 58,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#89",
+  "jp": "３-４.相性を補正する個人の成長値を上げるには",
+  "ref": "",
+  "cap": 44,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#91",
+  "jp": "学徒の@3r相性を補正する個人の成長値@0rを上げる事が",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#134",
+  "jp": "となり、@3r直前にセーブした所から再開@0rされます。",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#159",
+  "jp": "もし受領したクエストの内容や目的を忘れた場合は、",
+  "ref": "",
+  "cap": 48,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#161",
+  "jp": "@3rクエスト@0rなどで、内容や目的の確認をしましょう。",
+  "ref": "",
+  "cap": 52,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#191",
+  "jp": "データを本体のメモリー内に自動的に記録します。",
+  "ref": "",
+  "cap": 46,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#216",
+  "jp": "５-２.リセットによるやり直し",
+  "ref": "",
+  "cap": 28,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#257",
+  "jp": "山脈側）にある@3r入出門Ｌ@0rを目指さなくてはなりません。",
+  "ref": "",
+  "cap": 56,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#262",
+  "jp": "ロードを構成するフロアは、@3r生態監察@0r・@3r大気循環@0r・",
+  "ref": "",
+  "cap": 58,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#273",
+  "jp": "一般的に、ロードは@3r胎動@0rと呼ばれる７つの属性の影響を",
+  "ref": "",
+  "cap": 56,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#307",
+  "jp": "特殊鍵を持っている場合は自動的に扉が開きます。",
+  "ref": "",
+  "cap": 46,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#314",
+  "jp": "この時、開錠を試みる学徒が@3r盗賊技能@0rを習得していると、",
+  "ref": "",
+  "cap": 58,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#348",
+  "jp": "@3r盗賊技能@0rを持つ@3r盗賊@0r・@3r忍者@0r・@3rくノ一@0r・@3r狩人@0rといった",
+  "ref": "",
+  "cap": 76,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#350",
+  "jp": "宝箱を発見したら、これらの学徒に「@3r調べる@0r」や",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#352",
+  "jp": "盗賊技能をもつ学徒がいない場合や罠の調査を確実に",
+  "ref": "",
+  "cap": 48,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#364",
+  "jp": "また、パーティスキルが発動すると、@3rＴゲージが消費@0r",
+  "ref": "",
+  "cap": 54,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#366",
+  "jp": "パーティスキルの発動条件と、Ｔゲージの消費量に",
+  "ref": "",
+  "cap": 46,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#368",
+  "jp": "［@3rパーティスキルの発動条件@0r］",
+  "ref": "",
+  "cap": 34,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#371",
+  "jp": "@3r疾風の陣@0r：盗術系学科が１人と盗術系学科と性格相性が",
+  "ref": "",
+  "cap": 56,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#373",
+  "jp": "@3r疾走の陣@0r：盗術系学科が１人と盗術系学科と性格相性が",
+  "ref": "",
+  "cap": 56,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#385",
+  "jp": "このＴゲージは、学徒の相性値が高いほど、多くためる",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#390",
+  "jp": "まず同じ性格か、どの性格とも相性の良い中立の学徒で",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#401",
+  "jp": "発動できる学徒です。",
+  "ref": "",
+  "cap": 20,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#461",
+  "jp": "@3r錬成方法@0rにアイテムの錬成方法が登録されます。",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#463",
+  "jp": "アイテムの合成は、基本的に@3rがらくた@0r（@3r基本素材@0r）と",
+  "ref": "",
+  "cap": 60,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#464",
+  "jp": "がらくたのアイテムレベルに対応するランクの鉄や皮、",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#484",
+  "jp": "登録されます。",
+  "ref": "",
+  "cap": 14,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#488",
+  "jp": "@3r装備品@0r（@3r完成品@0r）の場合だと、基本的には@3rがらくた@0rと",
+  "ref": "",
+  "cap": 66,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#574",
+  "jp": "@3r相応しい学位@0r（@3r軍位@0r）を取得する事が出来ます。",
+  "ref": "",
+  "cap": 56,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#603",
+  "jp": "例えば、ロード内で@3r友好的な敵兵@0rと出会った場合に、",
+  "ref": "",
+  "cap": 54,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#621",
+  "jp": "なりますが、転生前のＨＰや相性補正値等を引き継ぐ",
+  "ref": "",
+  "cap": 48,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#631",
+  "jp": "また、支配率が@3rクエスト@0rの発生条件になる事もあります。",
+  "ref": "",
+  "cap": 58,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#636",
+  "jp": "ロードのうち@3r白い枠で囲まれている@0rものが、学徒に開放",
+  "ref": "",
+  "cap": 56,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#641",
+  "jp": "　@3r白枠@0r…学徒に開放されているロード",
+  "ref": "",
+  "cap": 40,
+  "group": "misc"
+ },
+ {
+  "id": "misc/tutorial.dat#671",
+  "jp": "@3r天竜召喚札を消費@0rして、目的地まで移動します。",
+  "ref": "",
+  "cap": 50,
+  "group": "misc"
+ }
+]

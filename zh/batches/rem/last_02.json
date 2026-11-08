@@ -1,0 +1,702 @@
+[
+ {
+  "id": "ui/GameTextStage.l#721",
+  "jp": "討伐目標 ： ポセイドドン　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 26,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#722",
+  "jp": "討伐目標 ： ポセイドドン　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#723",
+  "jp": "討伐目標 ： ポセイドドン　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#724",
+  "jp": "討伐目標 ： ポセイドドン　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#728",
+  "jp": "討伐目標 ： アメリ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 23,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#729",
+  "jp": "討伐目標 ： アメリ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 23,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#730",
+  "jp": "討伐目標 ： アメリ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 24,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#731",
+  "jp": "討伐目標 ： アメリ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 24,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#732",
+  "jp": "討伐目標 ： アメリ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 24,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#736",
+  "jp": "討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ５",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#737",
+  "jp": "討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ９",
+  "ref": "",
+  "cap": 27,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#738",
+  "jp": "討伐目標 ： ドラガネーシャ　　　エリア最大数 ： １２",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#739",
+  "jp": "討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ２０",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage.l#740",
+  "jp": "討伐目標 ： ドラガネーシャ　　　エリア最大数 ： ２５",
+  "ref": "",
+  "cap": 28,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#156",
+  "jp": "アリーナ１－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#157",
+  "jp": "アリーナ１－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#158",
+  "jp": "アリーナ１－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#159",
+  "jp": "アリーナ１－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#160",
+  "jp": "アリーナ１－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#161",
+  "jp": "アリーナ１－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#162",
+  "jp": "アリーナ１－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#163",
+  "jp": "アリーナ１－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#164",
+  "jp": "アリーナ２－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#165",
+  "jp": "アリーナ２－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#166",
+  "jp": "アリーナ２－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#167",
+  "jp": "アリーナ２－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#168",
+  "jp": "アリーナ２－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#169",
+  "jp": "アリーナ２－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#170",
+  "jp": "アリーナ２－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#171",
+  "jp": "アリーナ２－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#172",
+  "jp": "アリーナ３－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#173",
+  "jp": "アリーナ３－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#174",
+  "jp": "アリーナ３－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#175",
+  "jp": "アリーナ３－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#176",
+  "jp": "アリーナ３－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#177",
+  "jp": "アリーナ３－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#178",
+  "jp": "アリーナ３－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#179",
+  "jp": "アリーナ３－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#180",
+  "jp": "アリーナ４－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#181",
+  "jp": "アリーナ４－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#182",
+  "jp": "アリーナ４－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#183",
+  "jp": "アリーナ４－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#184",
+  "jp": "アリーナ４－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#185",
+  "jp": "アリーナ４－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#186",
+  "jp": "アリーナ４－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#187",
+  "jp": "アリーナ４－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#188",
+  "jp": "アリーナ５－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#189",
+  "jp": "アリーナ５－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#190",
+  "jp": "アリーナ５－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#191",
+  "jp": "アリーナ５－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#192",
+  "jp": "アリーナ５－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#193",
+  "jp": "アリーナ５－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#194",
+  "jp": "アリーナ５－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#195",
+  "jp": "アリーナ５－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#196",
+  "jp": "アリーナ６－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#197",
+  "jp": "アリーナ６－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#198",
+  "jp": "アリーナ６－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#199",
+  "jp": "アリーナ６－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#200",
+  "jp": "アリーナ６－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#201",
+  "jp": "アリーナ６－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#202",
+  "jp": "アリーナ６－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#203",
+  "jp": "アリーナ６－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#204",
+  "jp": "アリーナ７－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#205",
+  "jp": "アリーナ７－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#206",
+  "jp": "アリーナ７－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#207",
+  "jp": "アリーナ７－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#208",
+  "jp": "アリーナ７－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#209",
+  "jp": "アリーナ７－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#210",
+  "jp": "アリーナ７－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#211",
+  "jp": "アリーナ７－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#212",
+  "jp": "アリーナ８－１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#213",
+  "jp": "アリーナ８－２",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#214",
+  "jp": "アリーナ８－３",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#215",
+  "jp": "アリーナ８－４",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#216",
+  "jp": "アリーナ８－５",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#217",
+  "jp": "アリーナ８－６",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#218",
+  "jp": "アリーナ８－７",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#219",
+  "jp": "アリーナ８－８",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextStage2.l#220",
+  "jp": "ボスアリーナ１",
+  "ref": "",
+  "cap": 7,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#102",
+  "jp": "ヘルプテキスト１",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#103",
+  "jp": "ヘルプテキスト２",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#104",
+  "jp": "ヘルプテキスト３",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#105",
+  "jp": "ヘルプテキスト４",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#106",
+  "jp": "ヘルプテキスト５",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#107",
+  "jp": "ヘルプテキスト６",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#108",
+  "jp": "ヘルプテキスト７",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#109",
+  "jp": "ヘルプテキスト８",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#110",
+  "jp": "ヘルプテキスト９",
+  "ref": "",
+  "cap": 8,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#111",
+  "jp": "ヘルプテキスト１０",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#112",
+  "jp": "ヘルプテキスト１１",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#113",
+  "jp": "ヘルプテキスト１２",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#114",
+  "jp": "ヘルプテキスト１３",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#115",
+  "jp": "ヘルプテキスト１４",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#116",
+  "jp": "ヘルプテキスト１５",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#117",
+  "jp": "ヘルプテキスト１６",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#118",
+  "jp": "ヘルプテキスト１７",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#119",
+  "jp": "ヘルプテキスト１８",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#120",
+  "jp": "ヘルプテキスト１９",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#121",
+  "jp": "ヘルプテキスト２０",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ },
+ {
+  "id": "ui/GameTextUI.l#122",
+  "jp": "ヘルプテキスト２１",
+  "ref": "",
+  "cap": 9,
+  "group": "ui"
+ }
+]

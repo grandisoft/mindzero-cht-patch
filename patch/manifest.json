@@ -1,0 +1,1549 @@
+{
+ "generated": "2026-11-08T16:03:13",
+ "applied": 10593,
+ "files": [
+  {
+   "file": "CDImage/data/event/tutorial.dat",
+   "bytes": 33036
+  },
+  {
+   "file": "CDImage/data/event/zero_script/char_def.dat",
+   "bytes": 2376
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_01_IN_01.zsb",
+   "bytes": 236
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_01_OUT_01.zsb",
+   "bytes": 110
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_01_T_01.zsb",
+   "bytes": 140
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_01_T_02.zsb",
+   "bytes": 140
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_02_IN_01.zsb",
+   "bytes": 238
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_02_OUT_01.zsb",
+   "bytes": 138
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_02_T_01.zsb",
+   "bytes": 148
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_IN_A_01.zsb",
+   "bytes": 262
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_IN_N_01.zsb",
+   "bytes": 262
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_IN_O_01.zsb",
+   "bytes": 262
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_IN_Y_01.zsb",
+   "bytes": 262
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_OUT_A_01.zsb",
+   "bytes": 156
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_OUT_N_01.zsb",
+   "bytes": 156
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_OUT_O_01.zsb",
+   "bytes": 156
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_OUT_Y_01.zsb",
+   "bytes": 156
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_T_A_01.zsb",
+   "bytes": 212
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_T_N_01.zsb",
+   "bytes": 212
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_T_O_01.zsb",
+   "bytes": 212
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_03_T_Y_01.zsb",
+   "bytes": 212
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_04_IN_01.zsb",
+   "bytes": 244
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_04_OUT_01.zsb",
+   "bytes": 128
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/FACILITY_04_T_01.zsb",
+   "bytes": 250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/LAST_DUNGEON_01.zsb",
+   "bytes": 196
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/LAST_DUNGEON_02.zsb",
+   "bytes": 192
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/LAST_DUNGEON_03.zsb",
+   "bytes": 190
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/LAST_DUNGEON_04.zsb",
+   "bytes": 190
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_01.zsb",
+   "bytes": 2338
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_02.zsb",
+   "bytes": 3826
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_03.zsb",
+   "bytes": 7060
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_04.zsb",
+   "bytes": 1954
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_05.zsb",
+   "bytes": 7720
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_06.zsb",
+   "bytes": 688
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_07.zsb",
+   "bytes": 6150
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_08.zsb",
+   "bytes": 2426
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE00_09.zsb",
+   "bytes": 1944
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_01.zsb",
+   "bytes": 12460
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_02.zsb",
+   "bytes": 14768
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_03.zsb",
+   "bytes": 6664
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_04.zsb",
+   "bytes": 8396
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_05.zsb",
+   "bytes": 10806
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_06.zsb",
+   "bytes": 4586
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_07.zsb",
+   "bytes": 1756
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_08.zsb",
+   "bytes": 1900
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_09.zsb",
+   "bytes": 1802
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_10.zsb",
+   "bytes": 7794
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_11.zsb",
+   "bytes": 5628
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE01_12.zsb",
+   "bytes": 3142
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_01.zsb",
+   "bytes": 5352
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_02.zsb",
+   "bytes": 3218
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_03.zsb",
+   "bytes": 28306
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_04.zsb",
+   "bytes": 1348
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_05.zsb",
+   "bytes": 1354
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_06.zsb",
+   "bytes": 9344
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_07.zsb",
+   "bytes": 1834
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_08.zsb",
+   "bytes": 802
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_09.zsb",
+   "bytes": 1152
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_10.zsb",
+   "bytes": 914
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_11.zsb",
+   "bytes": 6922
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_12.zsb",
+   "bytes": 3398
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_13.zsb",
+   "bytes": 1606
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE02_14.zsb",
+   "bytes": 12158
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_01.zsb",
+   "bytes": 3750
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_02.zsb",
+   "bytes": 3386
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_03.zsb",
+   "bytes": 930
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_04.zsb",
+   "bytes": 1686
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_05.zsb",
+   "bytes": 10904
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_06.zsb",
+   "bytes": 3858
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE03_07.zsb",
+   "bytes": 1822
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_01.zsb",
+   "bytes": 5052
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_02.zsb",
+   "bytes": 1736
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_03.zsb",
+   "bytes": 20952
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_04.zsb",
+   "bytes": 1092
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_05.zsb",
+   "bytes": 1202
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_06.zsb",
+   "bytes": 2302
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE04_07.zsb",
+   "bytes": 1780
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_01.zsb",
+   "bytes": 21150
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_02.zsb",
+   "bytes": 1134
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_03.zsb",
+   "bytes": 966
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_04.zsb",
+   "bytes": 10474
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_05.zsb",
+   "bytes": 6382
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_06.zsb",
+   "bytes": 3366
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE05_07.zsb",
+   "bytes": 1854
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_01.zsb",
+   "bytes": 8230
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_02.zsb",
+   "bytes": 5868
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_03.zsb",
+   "bytes": 692
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_04.zsb",
+   "bytes": 8344
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_05.zsb",
+   "bytes": 2614
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_06.zsb",
+   "bytes": 2648
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_07.zsb",
+   "bytes": 4244
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_08.zsb",
+   "bytes": 9234
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_09.zsb",
+   "bytes": 482
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_10.zsb",
+   "bytes": 1224
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_11.zsb",
+   "bytes": 1270
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_12.zsb",
+   "bytes": 558
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_13.zsb",
+   "bytes": 8042
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_14.zsb",
+   "bytes": 4394
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_15.zsb",
+   "bytes": 1962
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE06_16.zsb",
+   "bytes": 866
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_01.zsb",
+   "bytes": 15292
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_02.zsb",
+   "bytes": 2052
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_03.zsb",
+   "bytes": 1354
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_04.zsb",
+   "bytes": 3082
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_05.zsb",
+   "bytes": 1068
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_06.zsb",
+   "bytes": 3260
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_07.zsb",
+   "bytes": 3390
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE07_08.zsb",
+   "bytes": 3138
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_01.zsb",
+   "bytes": 6618
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_02.zsb",
+   "bytes": 8048
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_03.zsb",
+   "bytes": 1886
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_04.zsb",
+   "bytes": 8436
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_05.zsb",
+   "bytes": 8920
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_06.zsb",
+   "bytes": 4190
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_07.zsb",
+   "bytes": 3458
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_08.zsb",
+   "bytes": 4702
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_09.zsb",
+   "bytes": 3010
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_10.zsb",
+   "bytes": 4422
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_11.zsb",
+   "bytes": 1468
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_12.zsb",
+   "bytes": 1958
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE08_13.zsb",
+   "bytes": 1650
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE09_01.zsb",
+   "bytes": 10946
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE09_02.zsb",
+   "bytes": 9346
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE09_03.zsb",
+   "bytes": 2328
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE09_04.zsb",
+   "bytes": 3058
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE09_05.zsb",
+   "bytes": 2810
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE09_06.zsb",
+   "bytes": 2232
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE10_01.zsb",
+   "bytes": 17662
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE10_02.zsb",
+   "bytes": 1358
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE10_03.zsb",
+   "bytes": 5292
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE10_04.zsb",
+   "bytes": 5880
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE10_05.zsb",
+   "bytes": 714
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE11_01.zsb",
+   "bytes": 10036
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE11_02.zsb",
+   "bytes": 15344
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE11_03.zsb",
+   "bytes": 5432
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE11_04.zsb",
+   "bytes": 10560
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE12_01.zsb",
+   "bytes": 2062
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE12_02.zsb",
+   "bytes": 5592
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE12_03.zsb",
+   "bytes": 708
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASE12_04.zsb",
+   "bytes": 1830
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_01_01.zsb",
+   "bytes": 2786
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_02_01.zsb",
+   "bytes": 5146
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_03_01.zsb",
+   "bytes": 4406
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_04_01.zsb",
+   "bytes": 5006
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_05_01.zsb",
+   "bytes": 5278
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_06_01.zsb",
+   "bytes": 6444
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_07_01.zsb",
+   "bytes": 2394
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_07_02.zsb",
+   "bytes": 1060
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_07_03.zsb",
+   "bytes": 394
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_08_01.zsb",
+   "bytes": 3180
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_08_02.zsb",
+   "bytes": 622
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_08_03.zsb",
+   "bytes": 2708
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_08_04.zsb",
+   "bytes": 388
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_09_01.zsb",
+   "bytes": 2362
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_09_02.zsb",
+   "bytes": 3350
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_09_03.zsb",
+   "bytes": 388
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_10_01.zsb",
+   "bytes": 1758
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_10_02.zsb",
+   "bytes": 1426
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_10_03.zsb",
+   "bytes": 474
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_10_04.zsb",
+   "bytes": 370
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_11_01.zsb",
+   "bytes": 1398
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_11_02.zsb",
+   "bytes": 1140
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_11_03.zsb",
+   "bytes": 464
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_11_04.zsb",
+   "bytes": 370
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_12_01.zsb",
+   "bytes": 1728
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_12_02.zsb",
+   "bytes": 1346
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_12_03.zsb",
+   "bytes": 466
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_12_04.zsb",
+   "bytes": 370
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_13_01.zsb",
+   "bytes": 3468
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_14_01.zsb",
+   "bytes": 3000
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_14_02.zsb",
+   "bytes": 2428
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_14_03.zsb",
+   "bytes": 1396
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_14_04.zsb",
+   "bytes": 330
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_15_01.zsb",
+   "bytes": 648
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_15_02.zsb",
+   "bytes": 818
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_15_03.zsb",
+   "bytes": 1736
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_15_04.zsb",
+   "bytes": 374
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_16_01.zsb",
+   "bytes": 1342
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_16_02.zsb",
+   "bytes": 1818
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_16_03.zsb",
+   "bytes": 3732
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_16_04.zsb",
+   "bytes": 374
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_17_01.zsb",
+   "bytes": 5410
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_18_01.zsb",
+   "bytes": 1548
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_18_02.zsb",
+   "bytes": 890
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_18_03.zsb",
+   "bytes": 378
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_19_01.zsb",
+   "bytes": 1442
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_19_02.zsb",
+   "bytes": 984
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_19_03.zsb",
+   "bytes": 388
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_20_01.zsb",
+   "bytes": 1288
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_20_02.zsb",
+   "bytes": 2540
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_20_03.zsb",
+   "bytes": 366
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_21_01.zsb",
+   "bytes": 4862
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_22_01.zsb",
+   "bytes": 2460
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_23_01.zsb",
+   "bytes": 5194
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_24_01.zsb",
+   "bytes": 1240
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_24_02.zsb",
+   "bytes": 2534
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_24_03.zsb",
+   "bytes": 358
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_25_01.zsb",
+   "bytes": 1842
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_25_02.zsb",
+   "bytes": 4796
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_25_03.zsb",
+   "bytes": 358
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_26_01.zsb",
+   "bytes": 990
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_26_02.zsb",
+   "bytes": 5058
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_26_03.zsb",
+   "bytes": 360
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_27_01.zsb",
+   "bytes": 988
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_27_02.zsb",
+   "bytes": 1156
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_27_03.zsb",
+   "bytes": 442
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_27_04.zsb",
+   "bytes": 252
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_28_01.zsb",
+   "bytes": 922
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_28_02.zsb",
+   "bytes": 1166
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_28_03.zsb",
+   "bytes": 442
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_28_04.zsb",
+   "bytes": 250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_29_01.zsb",
+   "bytes": 1012
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_29_02.zsb",
+   "bytes": 1048
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_29_03.zsb",
+   "bytes": 444
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_29_04.zsb",
+   "bytes": 248
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_30_01.zsb",
+   "bytes": 908
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_30_02.zsb",
+   "bytes": 1044
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_30_03.zsb",
+   "bytes": 446
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_30_04.zsb",
+   "bytes": 250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_31_01.zsb",
+   "bytes": 1150
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_31_02.zsb",
+   "bytes": 1094
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_31_03.zsb",
+   "bytes": 444
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_31_04.zsb",
+   "bytes": 248
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_32_01.zsb",
+   "bytes": 1108
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_32_02.zsb",
+   "bytes": 1086
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_32_03.zsb",
+   "bytes": 440
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_32_04.zsb",
+   "bytes": 244
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_33_01.zsb",
+   "bytes": 876
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_33_02.zsb",
+   "bytes": 1112
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_33_03.zsb",
+   "bytes": 442
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_33_04.zsb",
+   "bytes": 246
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_34_01.zsb",
+   "bytes": 1128
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_34_02.zsb",
+   "bytes": 1142
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_34_03.zsb",
+   "bytes": 440
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_34_04.zsb",
+   "bytes": 244
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_01.zsb",
+   "bytes": 1066
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_02.zsb",
+   "bytes": 1276
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_03.zsb",
+   "bytes": 834
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_04.zsb",
+   "bytes": 884
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_05.zsb",
+   "bytes": 860
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_06.zsb",
+   "bytes": 806
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_35_07.zsb",
+   "bytes": 446
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_36_01.zsb",
+   "bytes": 2014
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_36_02.zsb",
+   "bytes": 1186
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_36_03.zsb",
+   "bytes": 1426
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_36_04.zsb",
+   "bytes": 604
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_36_05.zsb",
+   "bytes": 1026
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_36_06.zsb",
+   "bytes": 446
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_37_01.zsb",
+   "bytes": 1472
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_37_02.zsb",
+   "bytes": 1660
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_37_03.zsb",
+   "bytes": 644
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_37_04.zsb",
+   "bytes": 670
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_37_05.zsb",
+   "bytes": 1500
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_37_06.zsb",
+   "bytes": 446
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_38_01.zsb",
+   "bytes": 3296
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_39_01.zsb",
+   "bytes": 1970
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_39_02.zsb",
+   "bytes": 2122
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_39_03.zsb",
+   "bytes": 504
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_40_01.zsb",
+   "bytes": 2230
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_40_02.zsb",
+   "bytes": 2492
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_40_03.zsb",
+   "bytes": 504
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_41_01.zsb",
+   "bytes": 2316
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_41_02.zsb",
+   "bytes": 2120
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_41_03.zsb",
+   "bytes": 490
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_42_01.zsb",
+   "bytes": 2698
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_42_02.zsb",
+   "bytes": 2322
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_42_03.zsb",
+   "bytes": 490
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_43_01.zsb",
+   "bytes": 3026
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_44_01.zsb",
+   "bytes": 974
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_44_02.zsb",
+   "bytes": 248
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_44_03.zsb",
+   "bytes": 956
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_44_04.zsb",
+   "bytes": 460
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_45_01.zsb",
+   "bytes": 974
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_45_02.zsb",
+   "bytes": 246
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_45_03.zsb",
+   "bytes": 1022
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_45_04.zsb",
+   "bytes": 460
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_46_01.zsb",
+   "bytes": 1110
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_46_02.zsb",
+   "bytes": 250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_46_03.zsb",
+   "bytes": 1044
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_46_04.zsb",
+   "bytes": 462
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_47_01.zsb",
+   "bytes": 938
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_47_02.zsb",
+   "bytes": 250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_47_03.zsb",
+   "bytes": 982
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_47_04.zsb",
+   "bytes": 462
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_48_01.zsb",
+   "bytes": 946
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_48_02.zsb",
+   "bytes": 248
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_48_03.zsb",
+   "bytes": 988
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_48_04.zsb",
+   "bytes": 462
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_49_01.zsb",
+   "bytes": 998
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_49_02.zsb",
+   "bytes": 246
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_49_03.zsb",
+   "bytes": 994
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_49_04.zsb",
+   "bytes": 462
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_50_01.zsb",
+   "bytes": 956
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_50_02.zsb",
+   "bytes": 248
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_50_03.zsb",
+   "bytes": 1004
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_50_04.zsb",
+   "bytes": 462
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_51_01.zsb",
+   "bytes": 986
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_51_02.zsb",
+   "bytes": 250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_51_03.zsb",
+   "bytes": 1102
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEREQ_51_04.zsb",
+   "bytes": 462
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_01.zsb",
+   "bytes": 2388
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_02.zsb",
+   "bytes": 1586
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_03.zsb",
+   "bytes": 1676
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_04.zsb",
+   "bytes": 1498
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_05.zsb",
+   "bytes": 1448
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_06.zsb",
+   "bytes": 1294
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_07.zsb",
+   "bytes": 1876
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_08.zsb",
+   "bytes": 1494
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_09.zsb",
+   "bytes": 1862
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_10.zsb",
+   "bytes": 1386
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_11.zsb",
+   "bytes": 1666
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_12.zsb",
+   "bytes": 1500
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_13.zsb",
+   "bytes": 1826
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_14.zsb",
+   "bytes": 3092
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_15.zsb",
+   "bytes": 1636
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_16.zsb",
+   "bytes": 1740
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_17.zsb",
+   "bytes": 1370
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_18.zsb",
+   "bytes": 1388
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_19.zsb",
+   "bytes": 1492
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_20.zsb",
+   "bytes": 1916
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_21.zsb",
+   "bytes": 1666
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_22.zsb",
+   "bytes": 2198
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_23.zsb",
+   "bytes": 2474
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_24.zsb",
+   "bytes": 1682
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_25.zsb",
+   "bytes": 616
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_26.zsb",
+   "bytes": 628
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_27.zsb",
+   "bytes": 744
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_28.zsb",
+   "bytes": 602
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_29.zsb",
+   "bytes": 874
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_30.zsb",
+   "bytes": 624
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_31.zsb",
+   "bytes": 934
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_32.zsb",
+   "bytes": 1010
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_33.zsb",
+   "bytes": 686
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_34.zsb",
+   "bytes": 762
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_35.zsb",
+   "bytes": 744
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_36.zsb",
+   "bytes": 686
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_37.zsb",
+   "bytes": 638
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_38.zsb",
+   "bytes": 528
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_39.zsb",
+   "bytes": 690
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_40.zsb",
+   "bytes": 782
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_41.zsb",
+   "bytes": 1370
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_42.zsb",
+   "bytes": 1546
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_43.zsb",
+   "bytes": 722
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_44.zsb",
+   "bytes": 850
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_45.zsb",
+   "bytes": 780
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/PHASEetc_46.zsb",
+   "bytes": 802
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/SKILL_CHECK.zsb",
+   "bytes": 156
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_01.zsb",
+   "bytes": 3804
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_02.zsb",
+   "bytes": 1260
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_03.zsb",
+   "bytes": 2628
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_04.zsb",
+   "bytes": 1772
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_05.zsb",
+   "bytes": 846
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_06.zsb",
+   "bytes": 804
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_07.zsb",
+   "bytes": 1250
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_08.zsb",
+   "bytes": 926
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_09.zsb",
+   "bytes": 1004
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_10.zsb",
+   "bytes": 698
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_11.zsb",
+   "bytes": 1562
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_11_1.zsb",
+   "bytes": 1470
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_12.zsb",
+   "bytes": 926
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_12_1.zsb",
+   "bytes": 852
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_13.zsb",
+   "bytes": 736
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_13_1.zsb",
+   "bytes": 614
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_14.zsb",
+   "bytes": 948
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_15.zsb",
+   "bytes": 1050
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_16.zsb",
+   "bytes": 1004
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_17.zsb",
+   "bytes": 1028
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/TUTORIAL_18.zsb",
+   "bytes": 1000
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/bg_test.zsb",
+   "bytes": 2702
+  },
+  {
+   "file": "CDImage/data/event/zero_script/scenario/jp/still_test.zsb",
+   "bytes": 6666
+  },
+  {
+   "file": "CDImage/data/jp/board.dat",
+   "bytes": 131376
+  },
+  {
+   "file": "CDImage/data/jp/termItem.dat",
+   "bytes": 19992
+  },
+  {
+   "file": "CDImage/text/TextDataEx.bin",
+   "bytes": 55579
+  },
+  {
+   "file": "CDImage/text/TextDataJP.bin",
+   "bytes": 23719
+  },
+  {
+   "file": "jp/gametext/GamePartsSkillText.l",
+   "bytes": 16962
+  },
+  {
+   "file": "jp/gametext/GameTextCharaName.l",
+   "bytes": 3496
+  },
+  {
+   "file": "jp/gametext/GameTextEvent.l",
+   "bytes": 15946
+  },
+  {
+   "file": "jp/gametext/GameTextEvent2.l",
+   "bytes": 3010
+  },
+  {
+   "file": "jp/gametext/GameTextItem.l",
+   "bytes": 7760
+  },
+  {
+   "file": "jp/gametext/GameTextMain.l",
+   "bytes": 528
+  },
+  {
+   "file": "jp/gametext/GameTextNetwork.l",
+   "bytes": 1906
+  },
+  {
+   "file": "jp/gametext/GameTextStage.l",
+   "bytes": 18632
+  },
+  {
+   "file": "jp/gametext/GameTextStage2.l",
+   "bytes": 4266
+  },
+  {
+   "file": "jp/gametext/GameTextUI.l",
+   "bytes": 9582
+  },
+  {
+   "file": "jp/gametext/GameTextUIEditor.l",
+   "bytes": 4004
+  }
+ ],
+ "warnings": [],
+ "warning_count": 0,
+ "font_substitutions": 34984
+}
