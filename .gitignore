@@ -14,3 +14,6 @@
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# 发布用压缩包（上传到 GitHub Release，不入库）
+/dist/
