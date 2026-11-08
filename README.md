@@ -14,13 +14,12 @@
 >
 > `text/extracted.json` 已随仓库提供，**无需重跑 `extract`**；只有游戏文件版本与本项目不同时，
 > 才需要 `restore` → `extract` → `build` → `install` 重新提取。
-> 依赖：Python 3.10+ 与 Pillow；缩放器另需 `windows-capture`、`numpy`、`psutil`。
+> 依赖：Python 3.10+ 与 Pillow。
 
 **不想自行构建？** 直接下载
-[Release v1.0.0](https://github.com/wknet1988/Mind-Zero-CHT-lang-pack/releases/tag/v1.0.0)：
-`MindZero_CHT_full_v1.0.0.7z` 是「汉化补丁 + 2x 整数倍全屏缩放器 + 启动脚本」的覆盖即用完整包，
-`MindZero_CHT_patch_v1.0.0.7z` 是纯汉化补丁。解压覆盖到 `MIND.exe` 所在目录即可，完整包里的
-`MindZero_CN/` 需保留在游戏根目录下一级，详见第八节与包内 `README_INSTALL.txt`。
+[Release v1.0.0](https://github.com/wknet1988/Mind-Zero-CHT-lang-pack/releases/tag/v1.0.0)
+的 `MindZero_CHT_patch_v1.0.0.7z`，把包内 `CDImage/` 与 `jp/` 覆盖到
+`MIND.exe` 所在目录即可生效，详见包内 `README_INSTALL.txt`。
 
 ---
 
@@ -152,12 +151,6 @@ cd "H:/SteamLibrary/steamapps/common/Mind Zero"
 ```
 MindZero_CN/
 ├── tools/mz.py            提取 / 构建 / 校验 / 安装 / 还原（单文件工具）
-├── tools/mzscale.py       自动整数倍缩放器（见第八节）
-├── tools/mzscale.json     缩放配置
-├── run_scale.bat          双击运行：监听游戏并自动缩放
-├── launch_and_scale.bat   双击运行：先启动游戏再缩放
-├── run_scale_hidden.vbs   无控制台后台常驻
-├── stop_scale.bat         停止后台缩放器
 ├── text/
 │   ├── extracted.json     全量文本 + 双语对照 + 槽位信息
 │   └── check.json         覆盖率、缺字、超长报告
@@ -171,9 +164,7 @@ MindZero_CN/
 │   ├── cp932_fallback.json CP932 编码兜底表（73 项）
 │   └── style.txt          翻译规范与术语表
 ├── patch/manifest.json    补丁清单（385 个补丁二进制不入库，本地 build 生成）
-├── backup/                原版备份（install 时自动生成，不入库）
-├── ref/README.md          参考项目来源说明（第三方源码不随仓库分发）
-└── mzscale.log            缩放器运行日志（不入库）
+└── backup/                原版备份（install 时自动生成，不入库）
 ```
 
 ## 六、修改译文后如何生效
@@ -203,142 +194,3 @@ build / install 不会在已汉化的字节上二次替换。
   **图片**而非文本渲染，则仍为日文原图，需要单独解包重绘。
 - 未做其它图片内文字（UI 贴图）汉化。
 - 语音仍为日文原音。
-
----
-
-## 八、整数倍分辨率与全屏显示
-
-### 问题
-
-游戏内部渲染**固定为 PSV 的 960×544**，没有任何分辨率选项。启动时创建一个
-`__CWindow__` / `MIND0` 无边框窗口，尺寸直接等于屏幕（本机 1920×1080），
-由 OpenGL 把 960×544 的画面**线性拉伸**进去 —— 水平 2.000×、垂直 1.985×，
-既不是整数倍又带插值，所以全屏时模糊、边缘发虚。
-
-### 参考项目与本机差异
-
-参考的是 [Wurielle/auto-lossless-scaling](https://github.com/Wurielle/auto-lossless-scaling)
-（`dev` 分支，TypeScript / Electron）。它的技术要点是：
-
-| auto-lossless-scaling | 本工程 `mzscale.py` |
-|---|---|
-| WQL 进程监控（`process-watcher`） | `psutil` 轮询 `MIND.exe` 创建/退出 |
-| `waitForProcessWindowCreation` 等窗口 | 按 PID + 窗口类 `__CWindow__` 找 `MIND0` |
-| `store.ts` 按进程存 profile、延迟触发 | `mzscale.json` 配置 + `scale_delay_ms` |
-| 改写 Lossless Scaling 的 `Settings.xml`、重启 LS | 不需要外部软件 |
-| 模拟 `Ctrl+Alt+S` 触发缩放 | 直接建立本地缩放管线 |
-| 退出时移除 profile、重启 LS | 退出时销毁输出窗口、还原游戏窗口 |
-
-**本机未安装 Lossless Scaling**（Steam 付费软件），因此没有直接复刻"改配置 +
-发快捷键"这一步，而是把它依赖的缩放能力在本地实现了，其余自动化骨架保持一致。
-
-### 实测结论
-
-1. `SetWindowPos` 可以把游戏窗口稳定改成 **960×544 且不会被游戏改回**
-   （连续观察 6 秒、以及改成 1280×720 均成立）。此时游戏以原生 1:1 渲染，最清晰。
-2. Windows Graphics Capture 按 HWND 能抓到这个 **OpenGL 窗口**，输出
-   `960×544 BGRA`，即使它被全屏输出窗口完全遮挡也持续有帧（9 秒 262 帧）。
-3. 把窗口拉到 1920×1088 时，画面锐度 **0.242**，反而低于对 960×544 做最近邻
-   2× 的 **0.291** —— 证实游戏确实是「固定 960×544 + 线性放大」，
-   靠放大窗口无法得到清晰画面，必须外部做最近邻缩放。
-
-### 方案
-
-```
-MIND.exe 窗口锁定 960×544（原生渲染，1:1 无拉伸）
-   ↓ Windows Graphics Capture（按 HWND，不受遮挡影响）
-960×544 BGRA 帧
-   ↓ 裁掉源画面上下各 2 行 → 960×540
-   ↓ GDI StretchBlt + COLORONCOLOR（最近邻，严格 2×2 像素复制）
-1920×1080 全屏无边框输出窗口（topmost / noactivate）
-```
-
-完整放大是 `960×544 × 2 = 1920×1088`，比 1080p 高 8 px；
-换算到源画面只需裁掉 4 行（上下各 2），就能**恰好铺满 1920×1080**，
-无黑边、无变形、无插值。整数倍由屏幕尺寸自动推导，换显示器会重新计算。
-
-### 其它分辨率（2K / 4K / 带鱼屏）
-
-有效 16:9 画面是 `960×540`。只有屏幕恰好是它的整数倍时才能既铺满、又不丢画面：
-**1080p = 2×、4K = 4×、8K = 8×** —— 这三种与 1080p 一样只裁上下各 2 行，
-无需任何改动。4K 每帧要绘制 3840×2160（约 1080p 的 4 倍像素量），若掉帧可把
-`minimum_update_interval_ms` 调到 25~33。
-
-**2560×1440（2K）没有整数倍解**（1440p 是 1080p 的 4/3 倍），只能二选一，
-由 `fit_mode` 决定：
-
-| 屏幕 | `fit`（默认，保画面） | `fill`（铺满优先） |
-|---|---|---|
-| 1920×1080 | 2× → 1920×1080，裁 4 行 | 同左 |
-| **3840×2160** | **4× → 3840×2160，裁 4 行** | 同左 |
-| 2560×1440 | 2× → 1920×1088 居中，左右各 320 px / 上下各 176 px 黑边，**零裁切** | 3× → 2559×1440 铺满，但裁掉约 11.8% 源画面 |
-| 1280×720 | 1× → 960×544 居中，四周黑边 | 2× → 铺满但裁掉 33.8% |
-| 3440×1440 | 2× → 1920×1088 居中，左右各 760 px 黑边 | 4× → 铺满但裁掉 33.8% |
-| 7680×4320 | 8× → 7680×4320，裁 4 行 | 同左 |
-
-`fit` 的做法：先取能覆盖屏幕的最小整数倍，若该倍率需裁掉的源像素超过
-`max_crop_ratio`（默认 2%；1080p/4K 的 4 行约 0.74%，在范围内）就逐级降倍率，
-直到不裁或裁得足够少，再把完整画面居中、四周填黑。这样 2K 上不会切掉 HUD 与
-字幕边缘。想强制铺满就设 `"fit_mode": "fill"`；想锁定倍率就设 `scale`
-（例如 2K 上 `"scale": 2`），此时 `fit_mode` 不生效。
-
-> 非整数倍（2K 的 2.667×）会破坏像素网格、重新引入插值模糊，与本项目目标冲突，
-> 因此不提供。`mode: "window2x"` 仍由游戏自身线性放大，不受 `fit_mode` 影响。
-
-### 使用
-
-```bash
-# 方式一：双击 MindZero_CN/launch_and_scale.bat（启动游戏 + 自动缩放）
-# 方式二：双击 MindZero_CN/run_scale.bat（工具常驻，之后照常用 Steam 启动游戏）
-# 方式三：无控制台后台运行
-wscript MindZero_CN/run_scale_hidden.vbs
-# 停止后台实例：MindZero_CN/stop_scale.bat
-
-# 查看当前缩放方案
-python MindZero_CN/tools/mzscale.py config
-# 自检：启动游戏 → 缩放 → 15 秒后自动退出
-python MindZero_CN/tools/mzscale.py test
-```
-
-工具会常驻并监听，游戏每次启动/退出都会自动应用与卸载，日志在
-`MindZero_CN/mzscale.log`。**游戏失焦约 1 秒后输出窗口自动隐藏**，
-Alt+Tab 切出去不会挡住桌面；重新聚焦自动恢复。
-
-### 配置项 `tools/mzscale.json`
-
-| 键 | 默认 | 说明 |
-|---|---|---|
-| `source_width/height` | 960 / 544 | 游戏原生渲染尺寸 |
-| `scale` | `0`（自动） | 自动推导整数倍；手工填数字则锁定该倍率，`fit_mode` 不再生效 |
-| `fit_mode` | `fit` | `fit` = 保画面优先（宁可留黑边）；`fill` = 铺满优先（允许裁切源画面） |
-| `max_crop_ratio` | `0.02` | `fit` 允许的源画面裁切比例上限；1080p/4K 的 4 行约 0.74% |
-| `monitor` | `0` | 输出显示器索引 |
-| `mode` | `integer` | `integer` = 最近邻管线；`window2x` = 只把游戏窗口设成 1920×1088（轻量但会糊） |
-| `scale_delay_ms` | 1800 | 检测到窗口后等待渲染稳定再开始 |
-| `minimum_update_interval_ms` | 16 | 捕获帧间隔下限 |
-| `forward_mouse` | true | 把输出窗口的鼠标坐标 ÷2 转发给游戏窗口 |
-| `mouse_forward_mode` | `postmessage` | 改为 `sendinput` 可兼容用 RawInput / DirectInput 读鼠标的情况 |
-| `hide_when_unfocused` | true | 失焦自动隐藏输出窗口 |
-| `auto_launch` | false | `run` 模式是否自动启动 `MIND.exe` |
-
-键盘不需要转发：`WS_EX_NOACTIVATE` 让输出窗口永不抢焦点，键盘始终直达游戏。
-
-### 依赖
-
-`windows-capture`、`psutil`、`pywin32`、`numpy`（已装进
-`C:/Users/wknet/.workbuddy/binaries/python/envs/default`）；`mzscale.py` 本身只用
-标准库 + ctypes 调用 Win32/GDI。`window2x` 模式零额外依赖。
-
-### 限制
-
-- 整数倍缩放是**像素完美但保留锯齿**，不会凭空增加细节；要真正提高 3D 渲染分辨率
-  需要改游戏内部的 render target（目前确认它是硬编码 960×544）。
-- 2K / 720p / 带鱼屏不是 1080p 的整数倍，**无法既铺满又零裁切**；默认 `fit` 留黑边，
-  `fill` 会裁掉部分画面（见上表）。屏幕小于 960×544 时 1× 也无法避免裁切。
-- `integer` 模式下鼠标靠消息转发，绝大多数 Win32 游戏可用；若个别界面点击位置
-  不准，把 `mouse_forward_mode` 改成 `sendinput`，或改用 `window2x` 模式。
-- 输出窗口为 topmost，会盖住部分叠加层（Steam / NVIDIA Overlay）；
-  失焦时自动隐藏可缓解。
-- 多显示器：`monitor` 非 0 时目前用虚拟桌面偏移估算位置，若要精确定位可在
-  `display_size()` 中改用 `EnumDisplayMonitors`。
-

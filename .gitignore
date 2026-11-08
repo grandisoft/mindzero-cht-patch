@@ -3,10 +3,6 @@
 /patch/*
 !/patch/manifest.json
 
-# 第三方项目源码归档：只保留来源说明，不分发他人代码
-/ref/*
-!/ref/README.md
-
 # 字库研究 / 调试截图、运行日志与缓存
 *.png
 *.log
