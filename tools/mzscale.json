@@ -5,6 +5,8 @@
   "source_width": 960,
   "source_height": 544,
   "scale": 0,
+  "fit_mode": "fit",
+  "max_crop_ratio": 0.02,
   "monitor": 0,
   "mode": "integer",
   "scale_delay_ms": 1800,

@@ -15,10 +15,16 @@ app.  The scaling stage is implemented locally:
       -> GDI StretchBlt with COLORONCOLOR (nearest neighbour) blows it up
          by an exact integer factor onto a fullscreen borderless window
 
-On a 1920x1080 desktop the game's 960x544 frame is doubled to 1920x1088;
-4 source rows are cropped (2 top + 2 bottom) so the visible result is exactly
-1920x1080 with a strict 2x2 pixel mapping - no interpolation, no blur,
-no aspect distortion, no letterboxing.
+The 16:9 part of the source is 960x540, so screens that are exact multiples
+(1920x1080 -> 2x, 3840x2160 -> 4x, 7680x4320 -> 8x) fill perfectly after
+cropping just 4 source rows (2 top + 2 bottom): strict NxN pixel mapping,
+no interpolation, no blur, no aspect distortion, no letterboxing.
+
+Other resolutions have NO integer factor that both fills the screen and keeps
+the whole picture (2560x1440 is 4/3 of 1080p).  'fit' mode (default) steps the
+factor down and centres the intact frame with black bars; 'fill' mode keeps
+the larger factor and fills the screen by cropping the source instead.  See
+fit_mode / max_crop_ratio in mzscale.json.
 
 Usage:
   python mzscale.py run      watch for MIND.exe and scale automatically
@@ -270,25 +276,44 @@ def display_size(monitor_index=0):
             u32.GetSystemMetrics(1))
 
 
+def _geometry(sw, sh, dw, dh, scale):
+    """Integer-scale geometry plus the fraction of source pixels it cuts."""
+    vis_w = max(1, min(dw // scale, sw))
+    vis_h = max(1, min(dh // scale, sh))
+    crop = ((sw - vis_w) // 2, (sh - vis_h) // 2)
+    dst = (vis_w * scale, vis_h * scale)
+    offset = ((dw - dst[0]) // 2, (dh - dst[1]) // 2)
+    loss = max((sw - vis_w) / sw, (sh - vis_h) / sh)
+    return (vis_w, vis_h, crop, dst, offset), loss
+
+
 def compute_plan(cfg):
     sw, sh = cfg['source_width'], cfg['source_height']
     mx, my, dw, dh = display_size(cfg.get('monitor', 0))
-    if cfg.get('scale'):
-        scale = int(cfg['scale'])
+    manual = int(cfg.get('scale') or 0)
+    fit_mode = cfg.get('fit_mode', 'fit')
+    max_crop = float(cfg.get('max_crop_ratio', 0.02))
+    if manual:
+        scale = manual
     else:
-        # smallest integer factor that still fills the screen (allows a tiny crop)
+        # Smallest integer factor whose full frame covers the screen.
         scale = max(1, math.ceil(max(dw / sw, dh / sh)))
-    vis_w = min(dw // scale, sw)
-    vis_h = min(dh // scale, sh)
-    crop_x = (sw - vis_w) // 2
-    crop_y = (sh - vis_h) // 2
-    dst_w, dst_h = vis_w * scale, vis_h * scale
-    off_x, off_y = (dw - dst_w) // 2, (dh - dst_h) // 2
+        if fit_mode == 'fit':
+            # Only screens that are exact multiples of 960x540 (1080p, 4K, 8K)
+            # can be filled losslessly.  On 1440p / 720p / ultrawide, step the
+            # factor down until the crop stays within max_crop_ratio, then
+            # centre the intact frame with black bars instead of cutting HUD.
+            while scale > 1:
+                _, loss = _geometry(sw, sh, dw, dh, scale)
+                if loss <= max_crop:
+                    break
+                scale -= 1
+    (vis_w, vis_h, crop, dst, offset), loss = _geometry(sw, sh, dw, dh, scale)
     return dict(source=(sw, sh), scale=scale, monitor=(mx, my, dw, dh),
-                crop=(crop_x, crop_y), visible=(vis_w, vis_h),
-                dest=(dst_w, dst_h), offset=(off_x, off_y),
+                crop=crop, visible=(vis_w, vis_h), dest=dst, offset=offset,
                 full=(sw * scale, sh * scale),
-                overscan=(sw * scale - dw, sh * scale - dh))
+                overscan=(sw * scale - dw, sh * scale - dh),
+                crop_ratio=loss, fit_mode=fit_mode, max_crop_ratio=max_crop)
 
 
 # ---------------------------------------------------------- output window ---
@@ -624,7 +649,11 @@ class Window2xAutomation:
 
     def __init__(self, cfg, hwnd):
         self.cfg, self.hwnd = cfg, hwnd
-        self.plan = compute_plan(cfg)
+        # This mode stretches the game window itself; always use the
+        # screen-filling factor, independent of fit_mode.
+        fill_cfg = dict(cfg)
+        fill_cfg['fit_mode'] = 'fill'
+        self.plan = compute_plan(fill_cfg)
         self.original = None
 
     def run(self, alive):
@@ -729,6 +758,15 @@ def show_config():
           (p['dest'][0], p['dest'][1], p['offset'][0], p['offset'][1]))
     print('  像素映射          : 严格 %dx%d，最近邻，无插值' %
           (p['scale'], p['scale']))
+    print('  填充策略          : %s（自动裁切上限 %.1f%%）' %
+          (p['fit_mode'], p['max_crop_ratio'] * 100))
+    print('  源画面裁切        : 水平 %d px / 垂直 %d px（%.2f%%）' %
+          (p['source'][0] - p['visible'][0],
+           p['source'][1] - p['visible'][1], p['crop_ratio'] * 100))
+    print('  黑边              : 左右各 %d px / 上下各 %d px' %
+          ((dw - p['dest'][0]) // 2, (dh - p['dest'][1]) // 2))
+    if p['crop_ratio'] > p['max_crop_ratio']:
+        print('  注意              : 屏幕小于原生画面或已到 1x，无法避免裁切')
 
 
 def main():
