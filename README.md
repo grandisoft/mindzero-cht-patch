@@ -1,6 +1,6 @@
-# Mind Zero（MIND≒0）中文汉化补丁
+# Mind Zero (MIND≒0) 意零 繁体中文汉化补丁
 
-针对 Steam 版《MIND≒0》（AppID 322630，PC 移植自 PSV）制作的中文汉化工程。
+针对 Steam 版《MIND≒0》（意零，AppID 322630，PC 移植自 PSV）制作的繁体中文汉化工程。
 本机工作副本当前已安装进游戏目录，可用一条命令还原为日文原版。
 
 > **从 GitHub 克隆本仓库开始**
