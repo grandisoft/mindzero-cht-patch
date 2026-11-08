@@ -1,7 +1,20 @@
 # Mind Zero（MIND≒0）中文汉化补丁
 
-针对 Steam 版《MIND≒0》（AppID 322630，PC 移植自 PSV）制作的中文汉化补丁。
-**当前版本已安装进游戏目录**，可用一条命令还原为日文原版。
+针对 Steam 版《MIND≒0》（AppID 322630，PC 移植自 PSV）制作的中文汉化工程。
+本机工作副本当前已安装进游戏目录，可用一条命令还原为日文原版。
+
+> **从 GitHub 克隆本仓库开始**
+> 本仓库只含工具、译文与文档，**不含游戏原始文件、已构建的补丁二进制、原版备份或字库调试图**
+> （见 `.gitignore`）。要生成可用补丁：
+> 1. 把仓库放到游戏根目录下，目录名必须是 `MindZero_CN`
+>    （`tools/mz.py` 按自身位置的上两级定位游戏目录）；
+> 2. Steam → 游戏属性 → 语言设为 **`日本語`**，并确认游戏文件是**未汉化的原版**；
+> 3. `python MindZero_CN/tools/mz.py build` 生成 `patch/`（`backup/` 缺失时直接以游戏目录原版字节为基底）；
+> 4. `python MindZero_CN/tools/mz.py install` 安装，会自动把原版备份到 `backup/`。
+>
+> `text/extracted.json` 已随仓库提供，**无需重跑 `extract`**；只有游戏文件版本与本项目不同时，
+> 才需要 `restore` → `extract` → `build` → `install` 重新提取。
+> 依赖：Python 3.10+ 与 Pillow；缩放器另需 `windows-capture`、`psutil`。
 
 ---
 
@@ -151,10 +164,11 @@ MindZero_CN/
 │   ├── font_fallback.json 字库缺字替换表（156 项）
 │   ├── cp932_fallback.json CP932 编码兜底表（73 项）
 │   └── style.txt          翻译规范与术语表
-├── patch/                 构建产物（385 个文件 + manifest.json）
-├── backup/                原版备份（385 个文件）
-├── ref/auto-ls/           参考项目 auto-lossless-scaling 的核心源码（dev 分支）
-└── mzscale.log            缩放器运行日志
+├── patch/manifest.json    补丁清单（385 个补丁二进制不入库，本地 build 生成）
+├── backup/                原版备份（install 时自动生成，不入库）
+├── ref/README.md          参考项目来源说明（第三方源码不随仓库分发）
+├── DLSS5_可行性评估.md    DLSS 5 / dlss5-anywhere 可行性评估
+└── mzscale.log            缩放器运行日志（不入库）
 ```
 
 ## 六、修改译文后如何生效
