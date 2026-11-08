@@ -14,7 +14,13 @@
 >
 > `text/extracted.json` 已随仓库提供，**无需重跑 `extract`**；只有游戏文件版本与本项目不同时，
 > 才需要 `restore` → `extract` → `build` → `install` 重新提取。
-> 依赖：Python 3.10+ 与 Pillow；缩放器另需 `windows-capture`、`psutil`。
+> 依赖：Python 3.10+ 与 Pillow；缩放器另需 `windows-capture`、`numpy`、`psutil`。
+
+**不想自行构建？** 直接下载
+[Release v1.0.0](https://github.com/wknet1988/Mind-Zero-CHT-lang-pack/releases/tag/v1.0.0)：
+`MindZero_CHT_full_v1.0.0.7z` 是「汉化补丁 + 2x 整数倍全屏缩放器 + 启动脚本」的覆盖即用完整包，
+`MindZero_CHT_patch_v1.0.0.7z` 是纯汉化补丁。解压覆盖到 `MIND.exe` 所在目录即可，完整包里的
+`MindZero_CN/` 需保留在游戏根目录下一级，详见第八节与包内 `README_INSTALL.txt`。
 
 ---
 
