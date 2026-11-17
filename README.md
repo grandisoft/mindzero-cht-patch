@@ -3,7 +3,7 @@
 针对 Steam 版《MIND≒0》（意零，AppID 322630，PC 移植自 PSV）制作的繁体中文汉化工程。
 本机工作副本当前已安装进游戏目录，可用一条命令还原为日文原版。
 
-> **从 GitHub 克隆本仓库开始**
+> **从 GitLab 克隆本仓库开始**
 > 本仓库只含工具、译文与文档，**不含游戏原始文件、已构建的补丁二进制、原版备份或字库调试图**
 > （见 `.gitignore`）。要生成可用补丁：
 > 1. 把仓库放到游戏根目录下，目录名必须是 `MindZero_CN`
@@ -17,7 +17,7 @@
 > 依赖：Python 3.10+ 与 Pillow。
 
 **不想自行构建？** 直接下载
-[Release v1.0.0](https://github.com/wknet1988/Mind-Zero-CHT-lang-pack/releases/tag/v1.0.0)
+[Release v1.0.0](https://gitlab.com/wknet1988/mindzero-zh-tw-patch/-/releases/v1.0.0)
 的 `MindZero_CHT_patch_v1.0.0.7z`，把包内 `CDImage/` 与 `jp/` 覆盖到
 `MIND.exe` 所在目录即可生效，详见包内 `README_INSTALL.txt`。
 
