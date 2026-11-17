@@ -17,7 +17,7 @@
 > 依赖：Python 3.10+ 与 Pillow。
 
 **不想自行构建？** 直接下载
-[Release v1.0.0](https://gitlab.com/wknet1988/mindzero-zh-tw-patch/-/releases/v1.0.0)
+[Release v1.0.0](https://gitlab.com/wknet1988/mindzero-cht-patch/-/releases/v1.0.0)
 的 `MindZero_CHT_patch_v1.0.0.7z`，把包内 `CDImage/` 与 `jp/` 覆盖到
 `MIND.exe` 所在目录即可生效，详见包内 `README_INSTALL.txt`。
 
