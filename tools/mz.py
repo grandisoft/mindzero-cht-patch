@@ -342,7 +342,7 @@ def cmd_extract(_args):
     todo = [e for e in entries if translatable(e["src"])]
     data = {
         "generated": datetime.now().isoformat(timespec="seconds"),
-        "game": str(GAME),
+        "game": GAME.name,  # 仅记录目录名，避免写入本机绝对路径
         "groups": list(groups),
         "counts": {k: len(v) for k, v in groups.items()},
         "translatable": {k: sum(1 for e in v if translatable(e["src"]))

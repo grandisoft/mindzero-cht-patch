@@ -48,8 +48,8 @@
 ## 二、使用方式
 
 ```bash
-# 进入工程目录
-cd "H:/SteamLibrary/steamapps/common/Mind Zero"
+# 进入游戏根目录（即 MIND.exe 所在目录， MindZero_CN 位于其下）
+cd "<游戏安装目录>"
 
 # 还原为日文原版
 <python> MindZero_CN/tools/mz.py restore
@@ -61,7 +61,7 @@ cd "H:/SteamLibrary/steamapps/common/Mind Zero"
 <python> MindZero_CN/tools/mz.py status
 ```
 
-`<python>` 建议使用带 Pillow 的解释器：`C:/Users/wknet/.workbuddy/binaries/python/envs/default/Scripts/python.exe`
+`<python>` 指任意带 Pillow 的 Python 3.10+ 解释器（按本机实际路径替换，例如虚拟环境中的 `python`）。
 
 > **语言前提（重要）**：本补丁改的是**日文语言包**。游戏必须以「日本語」运行才会读到这些文件。
 > Steam → 游戏右键 → 属性 → 语言 → `日本語`。
